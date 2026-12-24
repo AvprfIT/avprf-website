@@ -1,4 +1,6 @@
+
 @import 'tailwindcss';
+
 @source '../**/*.blade.php';
 @source '../**/*.js';
 
@@ -16,9 +18,10 @@
     padding-inline: 24px;
 }
 
+/* Merriweather */
 @font-face {
     font-family: 'Merriweather';
-    src: url('/fonts/merriweather-v33-latin-regular.woff2') format('woff2');
+    src: url('../fonts/merriweather-v33-latin-regular.woff2') format('woff2');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -26,15 +29,16 @@
 
 @font-face {
     font-family: 'Merriweather';
-    src: url('/fonts/merriweather-v33-latin-700.woff2') format('woff2');
+    src: url('../fonts/merriweather-v33-latin-700.woff2') format('woff2');
     font-weight: 700;
     font-style: normal;
     font-display: swap;
 }
 
+/* Poppins */
 @font-face {
     font-family: 'Poppins';
-    src: url('/fonts/poppins-v24-latin-regular.woff2') format('woff2');
+    src: url('../fonts/poppins-v24-latin-regular.woff2') format('woff2');
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -42,7 +46,7 @@
 
 @font-face {
     font-family: 'Poppins';
-    src: url('/fonts/poppins-v24-latin-500.woff2') format('woff2');
+    src: url('../fonts/poppins-v24-latin-500.woff2') format('woff2');
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -50,7 +54,7 @@
 
 @font-face {
     font-family: 'Poppins';
-    src: url('/fonts/poppins-v24-latin-600.woff2') format('woff2');
+    src: url('../fonts/poppins-v24-latin-600.woff2') format('woff2');
     font-weight: 600;
     font-style: normal;
     font-display: swap;
@@ -58,18 +62,56 @@
 
 @font-face {
     font-family: 'Poppins';
-    src: url('/fonts/poppins-v24-latin-700.woff2') format('woff2');
+    src: url('../fonts/poppins-v24-latin-700.woff2') format('woff2');
     font-weight: 700;
     font-style: normal;
     font-display: swap;
 }
 
+/* Global Typography */
 body {
     font-family: 'Poppins', sans-serif;
     font-weight: 400;
+    letter-spacing: 0.01em;
 }
 
+/* Headings */
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Merriweather', serif;
     font-weight: 700;
+}
+
+#mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: auto;
+    width: 300px;
+    max-width: 85%;
+    height: 100vh;
+    background: white;
+    z-index: 50;
+    overflow-y: auto;
+
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+#mobile-menu.active {
+    transform: translateX(0);
+}
+
+#mobile-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 40;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+#mobile-overlay.active {
+    opacity: 1;
+    visibility: visible;
 }
