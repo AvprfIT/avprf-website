@@ -47,6 +47,16 @@ class HomePageController extends Controller
             ],
         ];
 
+        $this->data['our_specialities'] = [
+            [
+                'image'=>"",
+                'name' => "General Medicine",
+                'description' => "Fever, Body Pain & General Health"
+            ]
+        ];
+
+
+
         return view('website/home')->with($this->data);
     }
 }

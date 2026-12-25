@@ -132,7 +132,8 @@
     <section class="w-full py-5">
         <div class="site-container py-5">
             <div class="grid lg:grid-cols-3 gap-5 lg:gap-10">
-                <div class="bg-[#fdefe1] p-5 lg:pr-35 rounded-2xl shadow hover:-translate-y-3 transition duration-500">
+                <div class="relative overflow-hidden bg-[#fdefe1] bg-cover bg-center p-5 lg:pr-25 rounded-2xl shadow hover:-translate-y-3 transition duration-500"
+                style="background-image: url('{{ asset('images/image1.jpg') }}');">
                     <h2
                         class="font-extrabold text-xl lg:text-1.5xl text-avprf-brown mb-3 flex gap-2 align-middle justify-start items-center">
                         <i data-lucide="Stethoscope" class="w-8 h-8 text-avprf-orange"></i>
@@ -178,8 +179,8 @@
 
     <section class="w-full py-5">
         <div class="site-container py-5">
-            <div class="grid grid-cols-2">
-                <div class="">
+            <div class="grid grid-cols-[60%_44%]">
+                <div class="pr-15">
                     <h2 class="font-extrabold text-xl lg:text-3xl text-avprf-brown leading-10 mb-8">Welcome to AVP Research
                         Foundation – Advancing Ayurveda Through Care, Education & Research.</h2>
                     <p class="font-normal text-[16px] tracking-wide leading-7 mb-5">Established in <strong>2002</strong>
@@ -217,9 +218,9 @@
     <section class="w-full py-5">
         <div class="site-container py-5">
 
-            <div class="flex justify-between gap-5">
+            <div class="lg:flex justify-between gap-5">
                 <div>
-                    <h2 class="font-extrabold text-xl lg:text-3xl text-avprf-brown leading-10 mb-5">Our Specialities</h2>
+                    <h2 class="font-extrabold text-3xl text-avprf-brown leading-10 mb-5">Our Specialities</h2>
                     <p class="font-normal text-[16px] tracking-wide leading-7 mb-5 line-clamp-2">Advancing Ayurveda Through
                         Specialised Care, Education & Research</p>
                 </div>
@@ -232,12 +233,9 @@
             </div>
 
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-6 items-center justify-center">
-
-
-
+            <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4 lg:gap-6 items-center justify-center">
                 <a href=""
-                    class="text-center bg-[#fdefe1] flex flex-col align-middle items-center  justify-between rounded-2xl  hover:-translate-y-3 transition duration-500">
+                    class="p-2 text-center bg-[#fdefe1] flex flex-col align-middle items-center  justify-between rounded-2xl  hover:-translate-y-3 transition duration-500">
                     <img src="/images/departments/AVPRF_General_Medicine.webp" alt="" class="rounded-2xl">
                     <div class="py-8 px-2">
                         <p class="font-semibold mb-3 text-[18px]  text-avprf-brown">General Medicine</p>
@@ -247,7 +245,7 @@
 
 
                 <a href=""
-                    class="text-center bg-[#fdefe1] flex flex-col align-middle items-center  justify-between rounded-2xl  hover:-translate-y-3 transition duration-500">
+                    class="p-2 text-center bg-[#fdefe1] flex flex-col align-middle items-center  justify-between rounded-2xl  hover:-translate-y-3 transition duration-500">
                     <img src="/images/departments/Anorectal_&_Proctology_Clinic.webp" alt="" class="rounded-2xl">
                     <div class="py-8 px-2">
                         <p class="font-semibold mb-3 text-[18px]  text-avprf-brown">Anorectal & Proctology</p>
@@ -415,7 +413,7 @@
                         <p class="font-normal text-sm  text-[#00000]  ">Chest Pain, Blood Pressure & Heart Care</p>
                     </div>
                 </a> --}}
-                {{-- 
+                {{--
                 <a href=""
                     class="text-center bg-[#fdefe1] flex flex-col align-middle items-center  justify-between rounded-2xl shadow hover:-translate-y-3 transition duration-500">
                     <img src="/images/AVPRF_Pulmonology_Respiratory_Medicine_Clinic.webp" alt="" class="rounded-2xl">
@@ -446,9 +444,9 @@
 
     <section class="w-full bg-[#FFF7ED] py-5">
         <div class="site-container py-5">
-            <div class="flex justify-between gap-5">
+            <div class="lg:flex justify-between gap-5">
                 <div>
-                    <h2 class="font-extrabold text-xl lg:text-3xl text-avprf-brown leading-10 mb-5">Our Doctors</h2>
+                    <h2 class="font-extrabold text-3xl text-avprf-brown leading-10 mb-5">Our Doctors</h2>
                     <p class="font-normal text-[16px] tracking-wide leading-7 mb-5 line-clamp-2">Experience Personalised
                         Ayurvedic
                         Care from Our Team of Expert Physicians</p>
@@ -471,7 +469,7 @@
                         <p class="font-normal text-sm mb-3  text-[#00000]">BAMS, MD (Ayu), Phd</p>
 
                         <a href="/clinics"
-                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors 
+                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors
                                                                 duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
                             <span class="relative z-10">Book an Appointment</span>
                         </a>
@@ -486,7 +484,7 @@
                         <p class="font-normal text-sm mb-3  text-[#00000]">BAMS, MD (Ayu)</p>
 
                         <a href="/clinics"
-                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors 
+                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors
                                                                 duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
                             <span class="relative z-10">Book an Appointment</span>
                         </a>
@@ -502,7 +500,7 @@
                         <p class="font-normal text-sm mb-3  text-[#00000]">BAMS, MD (Ayu), Phd</p>
 
                         <a href="/clinics"
-                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors 
+                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors
                                                                 duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
                             <span class="relative z-10">Book an Appointment</span>
                         </a>
@@ -518,7 +516,7 @@
                         <p class="font-normal text-sm mb-3  text-[#00000]">BAMS, MD (Ayu), Phd</p>
 
                         <a href="/clinics"
-                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors 
+                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors
                                                                 duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
                             <span class="relative z-10">Book an Appointment</span>
                         </a>
@@ -534,7 +532,7 @@
                         <p class="font-normal text-sm mb-3  text-[#00000]">BAMS, MD (Ayu), Phd</p>
 
                         <a href="/clinics"
-                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors 
+                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors
                                                                 duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
                             <span class="relative z-10">Book an Appointment</span>
                         </a>
@@ -550,7 +548,7 @@
                         <p class="font-normal text-sm mb-3  text-[#00000]">BAMS, MD (Ayu), Phd</p>
 
                         <a href="/clinics"
-                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors 
+                            class="relative inline-block overflow-hidden text-sm px-3 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors
                                                                 duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
                             <span class="relative z-10">Book an Appointment</span>
                         </a>
@@ -567,26 +565,81 @@
     <section class="w-full py-5">
         <div class="site-container py-5">
 
-            <div class="grid grid-cols-2 gap-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
                 <div>
-                    <h2 class="font-extrabold text-xl lg:text-3xl text-avprf-brown leading-10 mb-5">A trusted Institution
-                        since 2002</h2>
-                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-5 line-clamp-2">Advancing Ayurveda Through
-                        Specialised Care, Education & Research</p>
+                    <h2 class="font-extrabold text-xl lg:text-3xl text-avprf-brown leading-10 mb-5">A Legacy of Ayurveda Research Since 1980</h2>
+                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-3">Advancing Ayurveda Through Decades of Research, Education & Innovation.</p>
+                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-3">With a journey rooted in 1980, AVP Research Foundation has been committed to preserving, promoting and advancing the science of Ayurveda through research and education.</p>
+                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-3">Over the decades, our journey has witnessed pioneering clinical research initiatives, the development of digital knowledge resources and collaborations with reputed national and international institutions.</p>
+                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-3">From establishing research initiatives and documenting clinical outcomes to digitising classical Ayurvedic texts and developing innovative research platforms, we continue to bridge traditional Ayurvedic wisdom with modern scientific approaches.</p>
+                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-3">Today, AVP Research Foundation carries forward this legacy through specialised healthcare, academic excellence and collaborative research, contributing to the wider recognition and advancement of Ayurveda.</p>
                     <a href="/clinics"
                         class="relative inline-block overflow-hidden px-8 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
-                        <span class="relative z-10">Konw more</span>
+                        <span class="relative z-10">Discover Our Journey</span>
                     </a>
                 </div>
 
                 <div>
-                    <h2 class="font-extrabold text-xl lg:text-3xl text-avprf-brown leading-10 mb-5">Global Collaborations
+                    <h2 class="flex gap-2 items-center font-extrabold  text-xl lg:text-3xl text-avprf-brown leading-10 mb-5">
+                        <i data-lucide="Globe" class="w-8 h-8 text-avprf-orange"></i>
+                        Global Collaborations
                     </h2>
-                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-5 line-clamp-2">Advancing Ayurveda Through
-                        Specialised Care, Education & Research</p>
+                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-3">Ayurvedic Science Through
+                        National & International Research Partnerships.</p>
+                    <p class="font-normal text-[16px] tracking-wide leading-7 mb-5">Building national and international
+                        partnerships to advance Ayurveda through collaborative research, clinical studies and scientific
+                        innovation. Our collaborations with leading institutions, universities and research organisations
+                        contribute to strengthening the global recognition of Ayurveda.</p>
+                    <div class="grid grid-cols-2 sm:grid-cols-5 items-center justify-center align-middle gap-4 lg:gap-3 mb-7">
+                        <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/ayush.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                        <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/amis.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                        <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/ccrs.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                        <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/dsir.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                         <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/emblem.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                        <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/latvia.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                        <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/tamilnadutamil.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                         <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/tasu.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                        <div
+                            class="flex items-center justify-center p-2 border border-avprf-brown/20 rounded-xl bg-white h-24">
+                            <img src="{{ asset('images/logos/who.webp') }}" alt="Ministry of AYUSH"
+                                class="max-w-full max-h-16 object-contain">
+                        </div>
+                    </div>
                     <a href="/clinics"
                         class="relative inline-block overflow-hidden px-8 py-3 bg-white rounded-full border border-avprf-brown text-avprf-brown font-semibold transition-colors duration-300 before:absolute before:inset-0 before:w-0 before:bg-avprf-brown before:transition-all before:duration-300 hover:before:w-full hover:text-white">
-                        <span class="relative z-10">Konw more</span>
+                        <span class="relative z-10">Explore Our Collaborations</span>
                     </a>
                 </div>
             </div>
@@ -623,13 +676,14 @@
                 <p class="font-normal text-[16px] tracking-wide leading-7 mb-5 line-clamp-2">Get answers to common
                     questions about our Ayurvedic treatments, consultations, and healthcare services.</p>
             </div>
-            <div class="grid grid-cols-2 gap-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 align-middle items-center gap-10">
                 <div>
+                    <img src="images/faq.webp" class="rounded-3xl object-cover lg:h-[500px] w-full" />
                 </div>
 
                 <div>
                     @if (isset($faqs) && count($faqs) > 0)
-                        @foreach ($faqs  as $faq)
+                        @foreach ($faqs as $faq)
                             <details class="group bg-[#FFF7ED]  mb-2 rounded-xl p-5">
                                 <summary
                                     class="flex justify-between items-center cursor-pointer font-semibold text-avprf-brown">

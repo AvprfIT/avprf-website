@@ -1,13 +1,13 @@
 <footer class="w-full bg-avprf-brown py-5">
     <div class="site-container">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-6 items-center justify-center">
-            <div class="flex flex-row gap-5">
+            <div class="flex mt-2 flex-row gap-5">
                 <a href="/" class="shrink-0 bg-white h-23 rounded-md p-1 w-auto object-contain">
                     <img src="{{ asset('images/Logo.png') }}" alt="AVPRF" class="h-20 w-auto">
                 </a>
                 <div>
                     {{-- <h2 class="font-extrabold text-xl lg:text-xl text-white leading-10 mb-3">AVP Research Foundation</h2> --}}
-                    <p class="font-normal text-sm tracking-wide  text-white leading-7 mb-5 ">Established in 2002 under the visionary leadership of Founder P. R. Krishnakumar Ji, AVP Research Foundation is dedicated to advancing Ayurveda through specialised patient care, education, and scientific research.</p>
+                    <p class="font-normal text-sm tracking-wide  text-white leading-7">Established in 2002 under the visionary leadership of Founder P. R. Krishnakumar Ji, AVP Research Foundation is dedicated to advancing Ayurveda through specialised patient care, education, and scientific research.</p>
                 </div>
             </div>
             <div class="pl-30">
@@ -69,32 +69,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">About AVPRF</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex align-middle items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">About Us</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex align-middle items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Our History</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex align-middle items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Vision & Mission</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Leadership & Management</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Our Facilities</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Research Collaborations</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Awards & Recognition</a>
                     </li>
                 </ul>
@@ -102,32 +102,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Patient Care Guide</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Outpatient Consultation</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Ayurvedic Treatments</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Panchakarma Therapies</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Speciality Clinics</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Treatment Facilities</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">International Patients</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Book an Appointment</a>
                     </li>
                 </ul>
@@ -135,32 +135,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Specialities</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">General Medicine</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Anorectal & Proctology</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Dermatology</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Ophthalmology</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Gastroenterology</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Rheumatology</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Otolaryngology</a>
                     </li>
                 </ul>
@@ -168,32 +168,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Specialities</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Neurology</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Endocrinology & Diabetology</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Sexual & Reproductive</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Obstetrics & Gynaecology</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Urology</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Cardiology</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Oncology</a>
                     </li>
                 </ul>
@@ -201,32 +201,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Ayurvedic Therapies</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Panchakarma Therapy</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Abhyanga Therapy</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Shirodhara</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Pizhichil</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Njavarakizhi</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Podikizhi</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Elakizhi</a>
                     </li>
                 </ul>
@@ -234,32 +234,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Ayurveda Education</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Our Courses</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Workshops</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Internship</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Basic Ayurveda Course</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Beauty Therapy Course</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">International Courses</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Student Admission</a>
                     </li>
                 </ul>
@@ -267,66 +267,66 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Research & Publications</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Research Activities</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Clinical Research</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Research Collaborations</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Publications</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Research Projects</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Clinical Trails</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Case Study</a>
                     </li>
                 </ul>
             </div>
-            
+
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Ayurvedic Therapies</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Udwarthanam</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Nasya Therapy</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Vasti Therapy</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Kati Vasti</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Janu Vasti</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Netra Tarpana</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Karnapoorana</a>
                     </li>
                 </ul>
@@ -334,32 +334,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Ayurvedic Therapies</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Udwarthanam</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Nasya Therapy</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Vasti Therapy</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Kati Vasti</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Janu Vasti</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Netra Tarpana</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Karnapoorana</a>
                     </li>
                 </ul>
@@ -367,32 +367,32 @@
             <div>
                 <h2 class="font-medium text-[16px]  text-white leading-10 mb-3">Others</h2>
                 <ul class="flex flex-col align-middle justify-center gap-4">
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Careers</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Contact Us</a>
                     </li>
-                   <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                   <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Blogs</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Newsroom</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Student Login (LMS)</a>
                     </li>
-                    <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Patient login</a>
                     </li>
-                     <li class="flex items-start gap-3">
-                        <i data-lucide="Circle" class="w-3 h-3 shrink-0 text-avprf-cream"></i>
+                     <li class="flex items-center gap-3">
+                        <i data-lucide="Circle" class="w-2 h-2 shrink-0 text-avprf-cream"></i>
                         <a href="javascript:; "class="text-white text-sm">Donete</a>
                     </li>
                 </ul>
@@ -401,7 +401,7 @@
           <hr  class="bg-avprf-cream  h-0.3 text-avprf-cream mt-5  mb-5"/>
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center justify-center">
             <div>
-                 <p class="font-normal text-sm text-white leading-10 mb-3">© Copyright 2026 AVP Research Foundation. All rights reserved. </p>                 
+                 <p class="font-normal text-sm text-white leading-10 mb-3">© Copyright 2026 AVP Research Foundation. All rights reserved. </p>
             </div>
             <div class="text-end">
                 <a href="javascript:; "class="text-white text-sm  border-r pr-3 ">Privacy Policy</a>

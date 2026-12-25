@@ -16,7 +16,8 @@ import {
     ArrowRight,
     Menu,
     Plus,
-    Circle
+    Circle,
+    Globe
 } from 'lucide';
 
 createIcons({
@@ -37,7 +38,9 @@ createIcons({
         ArrowRight,
         Menu,
         Plus,
-        Circle
+        Circle,
+    Globe
+
     }
 });
 import Swiper from 'swiper';
@@ -85,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
-// mobile menu 
+// mobile menu
 document.addEventListener('DOMContentLoaded', () => {
 
     const toggle = document.getElementById('menu-toggle');
