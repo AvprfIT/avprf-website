@@ -1,7 +1,7 @@
 <?php
 
+use App\Http\Controllers\Website\HomePageController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('website/home');
-});
+Route::get('/', [HomePageController::class, 'index'])->name('home');
+

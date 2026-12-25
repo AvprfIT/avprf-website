@@ -1,7 +1,7 @@
-<header class="w-full bg-white sticky shadow-sm">
+<header class="w-full  sticky shadow-sm">
     <div class="bg-avprf-brown p-2.5">
         <div class="site-container">
-            <div class="hidden lg:grid grid-cols-2 gap-5">
+            <div class="hidden md:grid grid-cols-2 gap-5">
                 <div>
                     <ul class="flex flex-row gap-4 align-middle items-center justify-items-start">
                         <li>
@@ -37,7 +37,7 @@
             </div>
 
             {{-- Mobile view --}}
-            <div class="grid grid-cols-1 justify-items-center gap-3 lg:hidden">
+            <div class="grid grid-cols-1 justify-items-center gap-3 md:hidden">
                 <div>
                     <ul class="flex flex-row gap-4 align-middle items-center justify-items-start">
                         <li>
@@ -79,10 +79,10 @@
         <div class="flex items-center justify-between py-2">
 
             <a href="/" class="shrink-0">
-                <img src="{{ asset('images/Logo.png') }}" alt="AVPRF" class="h-17 w-auto">
+                <img src="{{ asset('images/Logo.png') }}" alt="AVPRF" class="h-20 w-auto">
             </a>
 
-            <ul class="hidden lg:flex items-center gap-7">
+            <ul class="hidden lg:flex items-center gap-10">
 
                 <li><a href="/" class=" text-black text-[15px] font-medium hover:text-[#FF7600]">Home</a></li>
 

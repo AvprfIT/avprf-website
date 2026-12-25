@@ -12,10 +12,9 @@
 }
 
 @utility site-container {
-    width: 100%;
-    max-width: 1280px;
-    margin: auto;
-    padding-inline: 24px;
+    width: 90%;
+    /* max-width: 1280px; */
+    margin: 0 auto;
 }
 
 /* Merriweather */
@@ -73,12 +72,13 @@ body {
     font-family: 'Poppins', sans-serif;
     font-weight: 400;
     letter-spacing: 0.01em;
+    background-color: #fffcf7;
 }
 
 /* Headings */
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Merriweather', serif;
-    font-weight: 700;
+    
 }
 
 #mobile-menu {
@@ -114,4 +114,12 @@ h1, h2, h3, h4, h5, h6 {
 #mobile-overlay.active {
     opacity: 1;
     visibility: visible;
+}
+
+
+/* Hero Slider */
+
+.heroSwiper {
+    width: 100%;
+    overflow: hidden;
 }

@@ -14,7 +14,9 @@ import {
     MapPin,
     ChevronDown,
     ArrowRight,
-    Menu
+    Menu,
+    Plus,
+    Circle
 } from 'lucide';
 
 createIcons({
@@ -33,10 +35,57 @@ createIcons({
         MapPin,
         ChevronDown,
         ArrowRight,
-        Menu
+        Menu,
+        Plus,
+        Circle
     }
 });
+import Swiper from 'swiper';
+import { Navigation, Pagination, Autoplay, EffectFade } from 'swiper/modules';
 
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
+import 'swiper/css/effect-fade';
+
+// Home page hero slider
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const heroSwiper = document.querySelector('.heroSwiper');
+
+    if (heroSwiper) {
+
+        new Swiper('.heroSwiper', {
+
+            modules: [Navigation, Pagination, Autoplay, EffectFade],
+
+            loop: true,
+
+            effect: 'fade',
+
+            speed: 1000,
+
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+
+            navigation:false,
+
+            pagination: false,
+            simulateTouch: true,
+            allowTouchMove: true,
+            grabCursor: true,
+
+        });
+
+    }
+
+});
+
+
+// mobile menu 
 document.addEventListener('DOMContentLoaded', () => {
 
     const toggle = document.getElementById('menu-toggle');
