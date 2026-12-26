@@ -1,4 +1,4 @@
-<header class="w-full  sticky shadow-sm">
+<header class="w-full  sticky top-0 z-50  shadow-sm bg-white">
     <div class="bg-avprf-brown p-2.5">
         <div class="site-container">
             <div class="hidden md:grid grid-cols-2 gap-5">
@@ -100,7 +100,9 @@
                 <li><a href="/education" class="text-black text-[15px] font-medium hover:text-[#FF7600]">Education</a>
                 </li>
 
-                <li><a href="/contact" class="text-black text-[15px] font-medium hover:text-[#FF7600]">E-Health</a></li>
+                <li><a href="/contact" class="text-black text-[15px] font-medium hover:text-[#FF7600]">Medical Informatics</a></li>
+
+                <li><a href="/contact" class="text-black text-[15px] font-medium hover:text-[#FF7600]">Ayurveda E-Health</a></li>
 
                 <li><a href="/contact" class="text-black text-[15px] font-medium hover:text-[#FF7600]">Contact</a></li>
 

@@ -10,7 +10,7 @@
                     <p class="font-normal text-sm tracking-wide  text-white leading-7">Established in 2002 under the visionary leadership of Founder P. R. Krishnakumar Ji, AVP Research Foundation is dedicated to advancing Ayurveda through specialised patient care, education, and scientific research.</p>
                 </div>
             </div>
-            <div class="pl-30">
+            <div class="xl:pl-30">
                 <h2 class="font-extrabold text-xl lg:text-xl text-white leading-10 mb-3">AVP Research Foundation</h2>
                 <ul class="flex flex-col gap-4">
                     <li class="flex items-start gap-3">
@@ -28,7 +28,7 @@
                     </li>
                 </ul>
             </div>
-            <div class="pl-40">
+            <div class="xl:pl-40">
                 <h2 class="font-extrabold text-xl lg:text-xl text-white leading-10 mb-3">Follow Us</h2>
                 <ul class="flex flex-col gap-4">
                     <li class="flex items-start gap-3">

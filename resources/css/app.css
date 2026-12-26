@@ -5,7 +5,7 @@
 @source '../**/*.js';
 
 @theme {
-    --color-avprf-brown: #572E00;
+    --color-avprf-brown: #3D1F00;
     --color-avprf-orange: #FF7600;
     --color-avprf-cream: #FFEEDB;
     --color-avprf-gold: #E3CD67;
@@ -15,6 +15,7 @@
     width: 90%;
     /* max-width: 1280px; */
     margin: 0 auto;
+    padding: 0px 20px;
 }
 
 /* Merriweather */
@@ -33,6 +34,38 @@
     font-style: normal;
     font-display: swap;
 }
+
+/* Playfair display */
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display-v40-latin-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display-v40-latin-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display-v40-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display-v40-latin-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
 
 /* Poppins */
 @font-face {
@@ -73,6 +106,7 @@ body {
     font-weight: 400;
     letter-spacing: 0.01em;
     background-color: #fffcf7;
+    color: #000000;
 }
 
 /* Headings */
